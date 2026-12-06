@@ -14842,6 +14842,47 @@
       "window_size": 10,
       "timestamp": "2026-12-05 15:58:04",
       "date": "2026-12-05"
+    },
+    {
+      "operation": "retrain",
+      "samples": {
+        "train": 80823,
+        "test": 20206,
+        "total": 101039
+      },
+      "training": {
+        "train_loss_mse": 0.00022400912712328136,
+        "train_mae": 0.009184424403625664,
+        "train_r2": 0.9953346182343212,
+        "test_loss_mse": 0.0011126466561108828,
+        "test_mae": 0.019247703331826283,
+        "test_rmse": 0.03335635855591678,
+        "test_r2": 0.7016909297138764
+      },
+      "model_config": {
+        "lstm_units_1": 64,
+        "lstm_units_2": 128,
+        "dropout_rate": 0.3,
+        "learning_rate": 0.001,
+        "bidirectional": false
+      },
+      "window_size": 10,
+      "epochs_run": 18,
+      "final_train_loss": 0.00013801867316942662,
+      "final_val_loss": 0.0011117883259430528,
+      "timestamp": "2026-12-06 15:27:22",
+      "date": "2026-12-06"
+    },
+    {
+      "operation": "prediction",
+      "last_actual_close": 345.69000244140625,
+      "predicted_next_price": 298.0244864010947,
+      "price_change": -47.66551604031156,
+      "price_change_percent": -13.788514479353728,
+      "data_points_used": 101039,
+      "window_size": 10,
+      "timestamp": "2026-12-06 15:55:03",
+      "date": "2026-12-06"
     }
   ]
 }
